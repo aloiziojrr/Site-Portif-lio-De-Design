@@ -1,0 +1,50 @@
+.background_dinamico {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  z-index: -1;
+  overflow: hidden;
+  width: 100%;
+  margin-bottom: 50px;
+  justify-content: space-around;
+}
+.imagem {
+  flex: 0 0 auto;
+  width: 300px;
+  height: auto;
+  object-fit: cover;
+  filter: grayscale(100%);
+  opacity: 0.09;
+}
+
+.back_track {
+  display: flex;
+  width: max-content;
+  flex-direction: row;
+  animation: scroll 80s linear infinite;
+}
+.back_track:nth-child(even) {
+  animation-direction: reverse;
+}
+.conteudo {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 5%;
+}
+.foto_perfil img {
+  width: auto;
+  height: 75%;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

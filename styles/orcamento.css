@@ -1,0 +1,55 @@
+.contente {
+  margin-top: 4%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+  margin-bottom: 23%;
+}
+.content h1 {
+  text-align: center;
+}
+
+.botoes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.botoes a {
+  font-family: var(--bold-font);
+  text-decoration: none;
+  font-size: 50px;
+  color: var(--preto);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--branco);
+  padding: 15px 20px;
+  border-radius: 12px;
+  width: 350px;
+  box-sizing: border-box;
+  justify-content: center;
+}
+
+.botoes a img {
+  height: auto;
+  width: 60px;
+}
+
+.botoes a:hover {
+  background-color: var(--preto);
+  color: var(--branco);
+  transition: 0.5s;
+}
+.botoes a.whatsapp:hover img {
+  content: url("../imagens/whatsapp-branco.png");
+  transition: 0.5s;
+}
+.botoes a.email:hover img {
+  content: url("../imagens/email-branco.png");
+  transition: 0.5s;
+}

@@ -1,0 +1,92 @@
+@font-face {
+  font-family: "Almarena Light";
+  src: url("../fonts/AlmarenaDisplayLight.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Almarena Bold";
+  src: url("../fonts/AlmarenaBold.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+}
+
+:root {
+  --preto: #16181c;
+  --branco: #f6f2d3;
+
+  --bold-font: "Almarena Bold", sans-serif;
+  --light-font: "Almarena Light", sans-serif;
+}
+
+.navegacao {
+  display: flex;
+  width: auto;
+  height: 10%;
+  flex-direction: row;
+  gap: 10%;
+  align-items: center;
+  justify-content: center;
+}
+
+.navegacao img {
+  height: auto;
+  width: 10%;
+  display: block;
+}
+.nav-bt {
+  font-family: var(--bold-font);
+  font-weight: 400;
+  color: var(--branco);
+  font-size: 30px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.5s;
+  padding: 5px 12px;
+  border-radius: 10px;
+}
+.nav-bt:hover {
+  color: var(--preto);
+  background-color: var(--branco);
+  border-radius: 10px;
+  transition: 0.5s;
+  padding: 5px 12px;
+}
+body {
+  background-color: var(--preto);
+  padding: 2% 5% 0% 9%; /* cima direita baixo esquerda  */
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: var(--bold-font);
+  color: var(--branco);
+  font-size: 80px;
+  margin-top: 0;
+}
+
+.mini-titulo {
+  font-family: var(--bold-font);
+  color: var(--branco);
+  font-size: 40px;
+}
+
+.paragrafo {
+  font-family: var(--light-font);
+  color: var(--branco);
+  font-size: 30px;
+}
+
+footer {
+  font-family: var(--bold-font);
+  color: var(--branco);
+  font-size: 20px;
+  text-align: center;
+  margin-top: 6%;
+}
